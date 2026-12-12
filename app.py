@@ -13,7 +13,7 @@ st.set_page_config(
     layout="wide"
 )
 
-API_URL = "http://127.0.0.1:8000/predict"
+API_URL = "https://student-performance-api-unza.onrender.com/predict"
 BASE_DIR = Path(__file__).resolve().parent
 
 # ---------------- SESSION STATE ----------------
