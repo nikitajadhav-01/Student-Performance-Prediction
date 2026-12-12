@@ -1,7 +1,10 @@
+
 pandas
 numpy
-matplotlib
-seaborn
 scikit-learn
 joblib
-jupyter
+fastapi
+uvicorn
+streamlit
+requests
+plotly
