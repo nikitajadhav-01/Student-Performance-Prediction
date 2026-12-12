@@ -8,3 +8,4 @@ uvicorn
 streamlit
 requests
 plotly
+scikit-learn==1.7.2
