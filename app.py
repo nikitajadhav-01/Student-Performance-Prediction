@@ -71,7 +71,7 @@ st.sidebar.write("Student Performance Prediction System")
 
 try:
     api_status = requests.get(
-        "http://127.0.0.1:8000/",
+       "https://student-performance-api-unza.onrender.com/",
         timeout=3
     ).status_code == 200
 except requests.exceptions.RequestException:
