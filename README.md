@@ -89,6 +89,14 @@ A REST API was developed using FastAPI.
 - Returns the predicted final grade.
 - Provides interactive API documentation through Swagger UI.
 
+ ### Live API Deployment
+
+The FastAPI backend is deployed on Render.
+
+- API URL: https://student-performance-api-unza.onrender.com
+- API Documentation: https://student-performance-api-unza.onrender.com/docs
+- Hosting Platform: Render
+
 **API endpoint:** `POST /predict`
 
 ## 📊 Streamlit Dashboard
